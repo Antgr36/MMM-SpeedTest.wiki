@@ -119,3 +119,25 @@ You can see the ID of the used server in name informations field on the mirror<b
   cd ~/MagicMirror/modules/MMM-SpeedTest
   npm run update
   ```
+
+## If MagicMirror² is updated (exemple MagicMirror v2.22.x to v2.23.x)
+
+```
+cd ~/MagicMirror/modules/MMM-SpeedTest
+npm run rebuild
+```
+
+## un-minify code (for develop only)
+(For modify sources)
+```
+cd ~/MagicMirror/modules/MMM-SpeedTest
+npm run reset
+```
+
+## delete package-lock.json and node_modules directory (for develop only)
+(For install testing for example)
+
+```
+cd ~/MagicMirror/modules/MMM-SpeedTest
+npm run clean
+```
